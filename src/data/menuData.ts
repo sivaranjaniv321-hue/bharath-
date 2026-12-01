@@ -58,7 +58,7 @@ const seeds: DishSeed[] = [
     true,
     4.8,
     'idli',
-    { image: '/src/assets/images/dish_sambar-idli_wm.jpg' },
+    { image: '/src/assets/images/dish_sambar_idli_1795445526992.jpg' },
   ],
   [
     'ghee-idli',
@@ -84,7 +84,7 @@ const seeds: DishSeed[] = [
     true,
     4.6,
     'dosa',
-    { image: '/src/assets/images/dish_plain-dosa_wm.jpg' },
+    { image: '/src/assets/images/dish_plain_dosa_1795445526295.jpg' },
   ],
   [
     'ghee-dosa',
@@ -248,7 +248,7 @@ const seeds: DishSeed[] = [
     true,
     4.6,
     'pongal',
-    { image: '/src/assets/images/dish_pongal_wm.jpg' },
+    { image: '/src/assets/images/dish_pongal_1795445526109.jpg' },
   ],
   [
     'ven-pongal',
@@ -290,7 +290,7 @@ const seeds: DishSeed[] = [
     true,
     4.5,
     'parotta',
-    { image: '/src/assets/images/dish_chapati_wm.jpg' },
+    { image: '/src/assets/images/dish_chapati_1795445529331.jpg' },
   ],
   [
     'parotta',
@@ -303,7 +303,7 @@ const seeds: DishSeed[] = [
     true,
     4.7,
     'parotta',
-    { image: '/src/assets/images/dish_parotta_wm.jpg' },
+    { image: '/src/assets/images/dish_parotta_1795445526117.jpg' },
   ],
   [
     'idiyappam',
@@ -381,7 +381,7 @@ const seeds: DishSeed[] = [
     true,
     4.4,
     'pongal',
-    { image: '/src/assets/images/dish_upma_wm.jpg' },
+    { image: '/src/assets/images/dish_upma_1795445527168.jpg' },
   ],
 
   // ================= TRADITIONAL TAMIL NADU FOODS =================
